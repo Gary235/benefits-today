@@ -1,0 +1,64 @@
+{
+  "sources": [
+    {
+      "id": "galicia",
+      "termsStatus": "terms-restrict",
+      "enabled": true,
+      "note": "Site T&C cl. 8 prohibit copying/redistribution/commercial use of content (LEGAL-REVIEW.md 3.1)"
+    },
+    {
+      "id": "santander",
+      "termsStatus": "unknown",
+      "enabled": true,
+      "note": "No site terms found; public page rejects non-browser clients (not bypassed)"
+    },
+    {
+      "id": "bbva",
+      "termsStatus": "terms-restrict",
+      "enabled": true,
+      "note": "Aviso legal prohibits copy/redistribution; site returns 403 to non-browser clients (not bypassed)"
+    },
+    {
+      "id": "nacion",
+      "termsStatus": "terms-restrict",
+      "enabled": true,
+      "note": "T&C: only communication/information use; reproduction/distribution prohibited"
+    },
+    {
+      "id": "provincia",
+      "termsStatus": "terms-restrict",
+      "enabled": true,
+      "note": "T&C: copies only for private and domestic purposes"
+    },
+    {
+      "id": "mercadopago",
+      "termsStatus": "unknown",
+      "enabled": true,
+      "note": "Public category pages are a 2019 merchant-logo directory with no discount data; real promos are in the logged-in app (out of scope). Terms: site T&C cl. 4.1 reserve IP in content; no scraping clause found"
+    },
+    {
+      "id": "modo",
+      "termsStatus": "terms-restrict",
+      "enabled": true,
+      "note": "T&C 1.5.1 bans automated tools to browse the site; cl. 7 no unauthorised commercial use"
+    },
+    {
+      "id": "naranjax",
+      "termsStatus": "terms-restrict",
+      "enabled": true,
+      "note": "T&C prohibit copying/exploiting site content; robots disallows deep promo pages"
+    },
+    {
+      "id": "osde",
+      "termsStatus": "unknown",
+      "enabled": true,
+      "note": "Only a privacy policy found; no site terms located"
+    },
+    {
+      "id": "deel",
+      "termsStatus": "unknown",
+      "enabled": false,
+      "note": "No public promo catalogue; logged-in data is out of scope"
+    }
+  ]
+}

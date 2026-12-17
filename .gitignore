@@ -1,0 +1,16 @@
+node_modules
+dist
+*.log
+.env
+
+# local tooling / runtime
+.omc/
+logs/
+*.pid
+.venv/
+__pycache__/
+*.db
+*.db-*
+*.log
+node_modules/
+dist/

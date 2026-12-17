@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta http-equiv="Content-Type" content="text/xml; charset=UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="cleartype" content="on"/>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+  <meta name="description" content="Con Mercado Pago siempre hay promociones. Mirá las ofertas que tenemos para vos y llevate eso que tanto te gusta.">
+  <meta name="author" content="Mercado Pago">
+
+  <title>Mercado Pago Promociones | Categorias</title>
+  <link rel="canonical" href="https://www.mercadopago.com.ar/promociones/categorias/">
+
+  <meta property="og:title" content="Mercado Pago Promociones | Categorias">
+  <meta property="og:description" content="En Mercado pago seleccionamos el mejor catálogo de productos para vos. Entrá y llevate todo lo que te gusta!">
+  <meta property="og:url" content="https://www.mercadopago.com.ar/promociones/categorias/">
+  <meta property="og:type" content="website">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="600">
+  <meta property="og:image:height" content="315">
+  <meta property="og:image" content="img/share.jpg">
+  
+  <meta name="theme-color" content="#00b1ea">
+  <meta name="msapplication-navbutton-color" content="#00b1ea">
+  <meta name="apple-mobile-web-app-status-bar-style" content="#00b1ea">
+
+  <link rel="shortcut icon" href="https://secure.mlstatic.com/components/resources/mp/desktop/images/favicon.ico?v=2.9.3/favicon.ico">
+  <link rel="image_src" href="https://secure.mlstatic.com/components/resources/mp/images/mercadopago-vertical-logo-95x88.png" type="image/jpeg">
+  <link rel="apple-touch-icon-precomposed" href="https://secure.mlstatic.com/components/resources/mp/desktop/images/apple-touch-icon-precomposed.png?v=2.9.3/apple-touch-icon-precomposed.png">
+  <link rel="apple-touch-icon-precomposed" href="https://secure.mlstatic.com/components/resources/mp/desktop/images/apple-touch-icon-72x72-precomposed.png?v=2.9.3/apple-touch-icon-72x72-precomposed.png">
+  <link rel="apple-touch-icon-precomposed" href="https://secure.mlstatic.com/components/resources/mp/desktop/images/apple-touch-icon-120x120-precomposed.png?v=2.9.3/apple-touch-icon-120x120-precomposed.png">
+  <link rel="apple-touch-icon-precomposed" href="https://secure.mlstatic.com/components/resources/mp/desktop/images/apple-touch-icon-144x144-precomposed.png?v=2.9.3/apple-touch-icon-144x144-precomposed.png">
+
+  <link rel="preload" href="https://http2.mlstatic.com/ui/webfonts/v3.0.0/proxima-nova/proximanova-light.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
+	<link rel="preload" href="https://http2.mlstatic.com/ui/webfonts/v3.0.0/proxima-nova/proximanova-regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
+	<link rel="preload" href="https://http2.mlstatic.com/ui/webfonts/v3.0.0/proxima-nova/proximanova-semibold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
+	<style>@font-face{font-family:'Proxima Nova';font-weight:300;font-display:swap;font-style:normal;src:url(https://http2.mlstatic.com/ui/webfonts/v3.0.0/proxima-nova/proximanova-light.woff2) format("woff2"),url(https://http2.mlstatic.com/ui/webfonts/v3.0.0/proxima-nova/proximanova-light.woff) format("woff"),url(https://http2.mlstatic.com/ui/webfonts/v3.0.0/proxima-nova/proximanova-light.ttf) format("truetype")}@font-face{font-family:'Proxima Nova';font-weight:400;font-display:swap;font-style:normal;src:url(https://http2.mlstatic.com/ui/webfonts/v3.0.0/proxima-nova/proximanova-regular.woff2) format("woff2"),url(https://http2.mlstatic.com/ui/webfonts/v3.0.0/proxima-nova/proximanova-regular.woff) format("woff"),url(https://http2.mlstatic.com/ui/webfonts/v3.0.0/proxima-nova/proximanova-regular.ttf) format("truetype")}@font-face{font-family:'Proxima Nova';font-weight:600;font-display:swap;font-style:normal;src:url(https://http2.mlstatic.com/ui/webfonts/v3.0.0/proxima-nova/proximanova-semibold.woff2) format("woff2"),url(https://http2.mlstatic.com/ui/webfonts/v3.0.0/proxima-nova/proximanova-semibold.woff) format("woff"),url(https://http2.mlstatic.com/ui/webfonts/v3.0.0/proxima-nova/proximanova-semibold.ttf) format("truetype")}</style>
+  <link rel="stylesheet" href="https://mercadopago.com/org-img/MP3/promociones/ar/2019/10_02_BOB_Categorias/css/category_18_10.css">
+ 
+  <!--[if lt IE 9]>
+    <script src="https://static.mlstatic.com/org-img/ch/vendor/html5shiv/html5shiv-3.7.0.js"></script>
+  <![endif]-->
+  <style>
+    .slideout-menu { position: fixed; left: auto; top: 65px; bottom: 0; right: 0; z-index: 0; width: 300px; -webkit-overflow-scrolling: touch; display: none; background: #00b1ea; text-align: right; } .slideout-panel { position:relative; z-index: 2; } .slideout-panel-overlay:after { position:absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, .8); content: ''; z-index: 100; } .slideout-open, .slideout-open body, .slideout-open .slideout-panel { overflow: hidden; } .slideout-open .slideout-menu { display: block; }
+  </style>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-MKDSSC6');</script>
+  <script type="text/javascript">
+    (function(p,u,s,h){
+      p._pcq=p._pcq||[];
+      p._pcq.push(['_currentTime',Date.now()]);
+      s=u.createElement('script');
+      s.type='text/javascript';
+      s.async=true;
+      s.src='https://cdn.pushcrew.com/js/12c2f0f04d9ea495b41161aa742bd31f.js';
+      h=u.getElementsByTagName('script')[0];
+      h.parentNode.insertBefore(s,h);
+    })(window,document);
+  </script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MKDSSC6"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<header>
+  <div class="mw-1200">
+    <a id="MP-Logo" class="mp-logo" href="https://www.mercadopago.com.ar/promociones/" title="Promociones de Mercado Pago">Mercado Pago</a>
+
+    <nav id="menu-mobile" class="menu__mobile">
+      <ul>
+        <li><a id="Menu-Mobile-Promociones" href="https://www.mercadopago.com.ar/promociones/" title="Promociones y Beneficios">Promociones</a></li>
+        <li><a id="Menu-Mobile-Categoria" href="https://www.mercadopago.com.ar/promociones/categorias/" title="Categorías">Categorías</a></li>
+        <li><a id="Menu-Mobile-Comprar-ML" href="https://www.mercadopago.com.ar/promociones/comprar-en-mercado-libre/" title="Comprar en Mercado Libre">Comprar en Mercado Libre</a></li>
+        <li><a id="Menu-Mobile-Tips-Compra" href="http://blog.mercadopago.com/tips-de-compra/" title="Tips de Compra" target="_blank" rel="noopener">Tips de Compra</a></li>
+        <li><a id="Menu-Mobile-Ingresa" href="https://www.mercadolibre.com/jms/mla/lgz/login?platform_id=mp&go=https://www.mercadopago.com/mla/accountSummary" title="Ingresa" target="_blank" rel="noopener">Ingresa</a></li>
+        <li><a id="Menu-Mobile-Registrate" href="https://www.mercadopago.com.ar/registration-mp?mode=mp&confirmation_url=https%3A%2F%2Fwww.mercadopago.com.ar%2Fpromociones%2F" title="Registrate">Registrate</a></li>
+        <li><a id="Menu-Mobile-Help" class="mp-help" href="https://www.mercadopago.com.ar/ayuda" target="_blank" rel="noopener">Ayuda</a></li>
+      </ul>
+    </nav>
+    <nav id="menu-desktop" class="menu__desktop">
+      <ul>
+        <li><a id="Menu-Desktop-Home" href="https://www.mercadopago.com.ar/promociones/" title="Inicio" class="hover">Promociones</a></li>
+        <li><a id="Menu-Desktop-Categoria" href="https://www.mercadopago.com.ar/promociones/categorias/" title="Comprar por categoría" class="hover active ">Categorías</a></li>
+        <li><a id="Menu-Desktop-Comprar-ML" href="https://www.mercadopago.com.ar/promociones/comprar-en-mercado-libre/" title="Comprar en Mercado Libre" class="hover">Comprar en Mercado Libre </a></li>
+        <li><a id="Menu-Desktop-Tips-Compra" href="http://blog.mercadopago.com/tips-de-compra/" title="Tips de Compra" target="_blank" rel="noopener">Tips de Compra</a></li>
+        <li><a id="Menu-Desktop-Ingresa" href="https://www.mercadolibre.com/jms/mla/lgz/login?platform_id=mp&go=https://www.mercadopago.com/mla/accountSummary" title="Ingresa" target="_blank" rel="noopener">Ingresa</a></li>
+        <li><a id="Menu-Desktop-Registrate" href="https://www.mercadopago.com.ar/registration-mp?mode=mp&confirmation_url=https%3A%2F%2Fwww.mercadopago.com.ar%2Fpromociones%2F" title="Registrate">Registrate</a></li>
+        <li><a id="Menu-Desktop-Help" href="https://www.mercadopago.com.ar/ayuda" title="Ayuda" target="_blank" rel="noopener">Ayuda</a></li>
+      </ul>
+    </nav>
+
+    <label id="Hamburger-Icon" class="toggle-button">
+      <span class="hamburger-top"></span>
+      <span class="hamburger-middle"></span>
+      <span class="hamburger-bottom"></span>
+    </label>
+  </div>
+</header>
+
+<main id="panel">
+  <section class="mw-1920 center">
+  <div class="hero ratio">
+
+    <div class="hero__content">
+      <div class="hero__content-wrapper">
+        <h1 class="hero__content-title">Promociones<br> por categoría</h1>
+        <p class="hero__content-subtitle">Comprá en tus marcas favoritas</p>
+      </div>
+    </div>
+
+    <a id="PromocionesPorCategoria" href="https://www.mercadopago.com.ar/promociones/categorias/#title" class="db" title="Promociones por categoría - Comprá con tus marcas favoritas">
+      <picture class="db img lh-0">
+        <source srcset="https://mercadopago.com/org-img/MP3/promociones/ar/2019/10_02_BOB_Categorias/img/header/768x420_categories.jpg" media="(max-width: 767px)">
+        <source srcset="https://mercadopago.com/org-img/MP3/promociones/ar/2019/10_02_BOB_Categorias/img/header/1366x420_categories.jpg" media="(max-width: 1365px)">
+        <source srcset="https://mercadopago.com/org-img/MP3/promociones/ar/2019/10_02_BOB_Categorias/img/header/1920x420_categories.jpg">
+        <img src="https://mercadopago.com/org-img/MP3/promociones/ar/2019/10_02_BOB_Categorias/img/header/768x420_categories.jpg" alt="Promociones por categoría - Comprá con tus marcas favoritas" class="db img lh-0">
+      </picture>
+    </a>
+  </div>
+</section>
+  <section id="turismo" class="category">
+  
+  
+<nav class="category__nav mw-1200">
+	<ul class="category__nav-list">
+		<li class="category__nav-item">
+			<a id="Tab-Indumentaria" href="https://www.mercadopago.com.ar/promociones/categorias/indumentaria" title="Indumentaria" class="category__nav-link">Indumentaria</a>
+		</li>
+		<li class="category__nav-item">
+			<a id="Tab-HomeDeco" href="https://www.mercadopago.com.ar/promociones/categorias/home-deco" title="Home &amp; Deco" class="category__nav-link">Home &amp; Deco</a>
+		</li>
+		<li class="category__nav-item">
+			<a id="Tab-Electro" href="https://www.mercadopago.com.ar/promociones/categorias/electro" title="Electrónica y Accesorios" class="category__nav-link">Electro</a>
+		</li>
+		<li class="category__nav-item">
+			<a id="Tab-Turismo" href="https://www.mercadopago.com.ar/promociones/categorias/turismo" title="Turismo" class="category__nav-link active">Turismo</a>
+		</li>
+		<li class="category__nav-item">
+			<a id="Tab-Cuponera" href="https://www.mercadopago.com.ar/promociones/categorias/cuponeras" title="Cuponeras" class="category__nav-link">Cuponeras</a>
+		</li>
+		<li class="category__nav-item">
+			<a id="Tab-Experiencias" href="https://www.mercadopago.com.ar/promociones/categorias/otros" title="Experiencias" class="category__nav-link">Experiencias</a>
+		</li>
+		<li class="category__nav-item">
+			<a id="Tab-Tarjetas" href="https://www.mercadopago.com.ar/promociones/tarjeta-prepaga-mastercard" title="Tarjetas" class="category__nav-link">Tarjetas</a>
+		</li>
+		<li class="category__nav-item">
+			<a id="Tab-Servicios" href="https://www.mercadopago.com/org-img/MP3/promociones/ar/2017/BOB/servicios.html" title="Servicios" class="category__nav-link">Servicios</a>
+		</li>
+		<li class="category__nav-item">
+			<a id="Tab-Mercado-Credito" href="https://www.mercadopago.com.ar/promociones/mercado-credito" title="Cuotas sin Tarjeta" class="category__nav-link">Cuotas sin tarjeta</a>
+		</li>
+	</ul>
+</nav>
+
+
+  <div class="category__container mw-1200">
+    <div class="category__info">
+      <div>
+        <img class="category__img" src="https://mercadopago.com/org-img/MP3/promociones/ar/2019/10_02_BOB_Categorias/img/turismo_categoria.jpg" alt="Promociones en Turismo">
+      </div>
+      <div>
+        <h2 class="category__title">Promociones en Turismo</h2>
+        <p>Viajá y date el gusto</p>
+        <p>Elegí el destino para vos y Mercado Pago te resuelve todo el resto.</p>
+      </div>
+    </div>
+
+    <div id="mujer" class="category__logos">
+      
+      <div class="category__logo">
+        <a id="CentralDePasajes" class="category__logo-is-highlighted" href="http://www.centraldepasajes.com.ar" title="Central De Pasajes" target="_blank" rel="noopener">
+          <img src="https://mercadopago.com/org-img/MP3/promociones/ar/2019/10_02_BOB_Categorias/img/merchants/central_de_pasajes.png" alt="Central De Pasajes">
+        </a>
+      </div>
+      
+      <div class="category__logo">
+        <a id="ColoniaExpress" class="category__logo-is-highlighted" href="http://coloniaexpress.com" title="Colonia Express" target="_blank" rel="noopener">
+          <img src="https://mercadopago.com/org-img/MP3/promociones/ar/2019/10_02_BOB_Categorias/img/merchants/colonia_express.png" alt="Colonia Express">
+        </a>
+      </div>
+      
+      <div class="category__logo">
+        <a id="Seacat" class="category__logo-is-highlighted" href="http://www.seacatcolonia.com.ar/" title="Seacat" target="_blank" rel="noopener">
+          <img src="https://mercadopago.com/org-img/MP3/promociones/ar/2019/10_02_BOB_Categorias/img/merchants/seacat.png" alt="Seacat">
+        </a>
+      </div>
+      
+      <div class="category__logo">
+        <a id="Plataforma10" class="category__logo-is-highlighted" href="http://www.plataforma10.com/ar/pasajes-micro" title="Plataforma 10" target="_blank" rel="noopener">
+          <img src="https://mercadopago.com/org-img/MP3/promociones/ar/2019/10_02_BOB_Categorias/img/merchants/plataforma_10.png" alt="Plataforma 10">
+        </a>
+      </div>
+      
+      <div class="category__logo">
+        <a id="Hertz" class="category__logo-is-highlighted" href="https://www.hertz.com.ar/" title="Hertz" target="_blank" rel="noopener">
+          <img src="https://mercadopago.com/org-img/MP3/promociones/ar/2019/10_02_BOB_Categorias/img/merchants/hertz.png" alt="Hertz">
+        </a>
+      </div>
+      
+      <div class="category__logo">
+        <a id="KilometroUno" class="category__logo-is-highlighted" href="https://www.kilometrounoviajes.com.ar/" title="Kilometro Uno" target="_blank" rel="noopener">
+          <img src="https://mercadopago.com/org-img/MP3/promociones/ar/2019/10_02_BOB_Categorias/img/merchants/kilometro_uno.png" alt="Kilometro Uno">
+        </a>
+      </div>
+      
+      <div class="category__logo">
+        <a id="AseguraTuViaje" href="https://www.aseguratuviaje.com.ar/" title="Asegura Tu Viaje" target="_blank" rel="noopener">
+          <img src="https://mercadopago.com/org-img/MP3/promociones/ar/2019/10_02_BOB_Categorias/img/merchants/asegura_tu_viaje.png" alt="Asegura Tu Viaje">
+        </a>
+      </div>
+      
+    </div>
+  </div>
+</section>
+  <section class="registry">
+  <h3>Si todavía no estás registrado en <span>Mercado Pago</span>, <b>¡Sumate ahora, es muy simple!</b></h3>
+
+  <a id="Registro-Footer" href="https://www.mercadopago.com.ar/registration-mp?mode=mp&confirmation_url=https%3A%2F%2Fwww.mercadopago.com.ar%2Fpromociones%2F" title="Registrate ahora">Registrate ahora</a>
+</section>
+</main><footer role="contentinfo" class="nav-footer">
+  <div class="nav-footer-primaryinfo">
+    <div class="nav-footer-info">
+      <nav class="nav-footer-navigation">
+        <a href="https://www.mercadopago.com.ar/ayuda" target="_blank">Ayuda</a>
+        <a href="https://www.mercadopago.com.ar/comercial" target="_blank">Contacto comercial</a>
+        <a href="https://www.mercadopago.com.ar/ayuda/terminos-y-politicas_194" target="_blank">Términos y políticas</a>
+        <a href="https://www.mercadopago.com.ar/developers/es/" target="_blank">Desarrolladores</a>
+        <a href="http://investor.mercadolibre.com/" target="_blank">Investor relations</a>
+      </nav>
+      <div class="nav-footer-social">
+        <a href="https://www.facebook.com/MercadoPago/?fref=ts" target="_blank">
+          <span class="nav-icon-facebook"></span>
+        </a>
+        <a href="https://twitter.com/mercadopago?lang=es" target="_blank">
+          <span class="nav-icon-twitter"></span>
+        </a>
+        <a href="https://www.linkedin.com/showcase/10664354" target="_blank">
+          <span class="nav-icon-linkedin"></span>
+        </a>
+        <a href="https://www.youtube.com/channel/UC4fvWBwnNs0d97Kwp_6Y64g" target="_blank">
+          <span class="nav-icon-youtube"></span>
+        </a>
+      </div>
+    </div>
+    <small class="nav-footer-copyright">Copyright © 2019 MercadoLibre S.R.L.</small>
+  </div>
+</footer><script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/slideout/1.0.1/slideout.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-modal/0.9.1/jquery.modal.min.js"></script>
+<script src="https://mercadopago.com/org-img/MP3/promociones/ar/2019/10_02_BOB_Categorias/js/categories.js"></script>
+
+<script>
+  (function(h,o,t,j,a,r){
+    h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+    h._hjSettings={hjid:491792,hjsv:5};
+    a=o.getElementsByTagName('head')[0];
+    r=o.createElement('script');r.async=1;
+    r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+    a.appendChild(r);
+  })(window,document,'//static.hotjar.com/c/hotjar-','.js?sv=');
+</script>
+
+<script type="text/javascript">
+  (function(a, b) {
+  a.GoogleAnalyticsObject = b;
+  a['MeliAnalyticsData'] = {dimensions:''};
+  a[b] = a[b] || function() {
+    (a[b].q = a[b].q || []).push(arguments)
+  };
+  a[b].l = 1 * new Date
+  })(window, "meli_ga");
+  meli_ga("set", "title", "app-mp-landing-insite");
+  meli_ga("set", "page", "/LANDINGS/ALWAYSON/");
+  meli_ga("set", "dimension1", "desktop");
+  meli_ga('send', 'pageview');
+  (function(b, d) {
+  var a = b.createElement("iframe");
+  (a.frameElement || a).style.cssText = "width: 0; height: 0; border: 0; position: absolute";
+  a.src = "javascript:false";
+  a.id = "GoogleAnalyticsIframe";
+  var c = b.getElementsByTagName("script")[0];
+  c.parentNode.insertBefore(a, c);
+  a = a.contentWindow.document;
+  a.open().write("<body onload=\"var js = document.createElement('script');js.src = '" + d + "';document.body.appendChild(js);\">");
+  a.close()
+  })(document, "https://analytics.mlstatic.com/ga/mla-mp-analytics.min.gz.js");
+</script>
+
+<script>
+  (function (w, r) {
+    w[r] = w[r] || function () {
+      (w[r].q = w[r].q || []).push(arguments)
+    }
+  })(window, 'melidata');
+  (function (d, u) {
+    var i = d.createElement('iframe');
+    (i.frameElement || i).style.cssText = "width: 0; height: 0; border: 0; position: absolute";
+    i.src = "javascript:false";
+    i.id = "MelidataIframe";
+    var t = d.getElementsByTagName('script')[0];
+    t.parentNode.insertBefore(i, t);
+    var doc = i.contentWindow.document;
+    doc.open().write('<body onload="' +
+      'window.inDapIF = true;' +
+      'var js = document.createElement(\'script\');' +
+      'js.src = \'' + u + '\';' +
+      'document.body.appendChild(js);">');
+    doc.close();
+  })(document, 'https://analytics.mlstatic.com/melidata/js/3/last/melidata.min.js');
+</script>
+
+<script>
+  $(function() {
+    meli_ga("set", "page", "/PROMOTIONS/LANDING/CATEGORIES");
+    meli_ga('send', 'pageview');
+    melidata("send", "view", {
+      path:"/promotions/landing/categories",
+      type: "view"
+    });
+  });
+
+  $('#Registro-Footer').click(function(){
+    melidata("send", "event", {
+      path: "/promotions/landing/register_now",
+      type: "event"
+    });
+    meli_ga('send', 'event', 'PROMOTIONS', 'CLICK_REGISTER_NOW');
+  });
+
+  $(function() {
+    $('a').on('click', function() {
+      var link = $(this)[0].id;
+      meli_ga('send', 'event', 'PROMOTIONS', 'TARJETAS', link);
+    });
+  });
+</script>
+</body>
+</html>

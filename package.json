@@ -1,0 +1,38 @@
+{
+  "name": "benefits-aggregator",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "ingest": "tsx src/ingestion/run.ts",
+    "check:contrast": "node scripts/check-contrast.mjs",
+    "map:build": "NODE_OPTIONS=--dns-result-order=ipv4first tsx src/ingestion/osm.ts",
+    "source:disable": "tsx src/ingestion/source-cli.ts disable",
+    "source:enable": "tsx src/ingestion/source-cli.ts enable"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "leaflet": "^1.9.4",
+    "leaflet.markercluster": "^1.5.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.12",
+    "@types/leaflet.markercluster": "^1.5.4",
+    "@types/node": "^22.20.8",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright-core": "^1.66.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8"
+  }
+}
